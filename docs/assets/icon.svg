@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#44345f"/><stop offset=".65" stop-color="#946c87"/><stop offset="1" stop-color="#edac97"/></linearGradient>
+ <linearGradient id="cap" x2=".2" y2="1"><stop stop-color="#fff5fb"/><stop offset="1" stop-color="#d6c4eb"/></linearGradient>
+ <linearGradient id="mint" x2=".3" y2="1"><stop stop-color="#d1ffe4"/><stop offset="1" stop-color="#69ba9a"/></linearGradient>
+ <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#b9f3ce"/><stop offset="1" stop-color="#417d69"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffd3ac" stop-opacity=".6"/><stop offset="1" stop-color="#ffc9a5" stop-opacity="0"/></radialGradient>
+ <clipPath id="canvas"><rect x="0" y="0" width="1024" height="1024" rx="210"/></clipPath>
+ <clipPath id="sphere"><circle cx="512" cy="485" r="253"/></clipPath>
+</defs>
+<g clip-path="url(#canvas)">
+ <rect width="1024" height="1024" fill="url(#sky)"/>
+ <circle cx="725" cy="280" r="350" fill="url(#glow)"/>
+ <circle cx="728" cy="278" r="136" fill="#ffd2ac"/>
+ <path d="M0 674Q205 580 411 677T1024 641V1024H0Z" fill="#514966"/>
+ <path d="M0 769Q242 658 493 748T1024 714V1024H0Z" fill="#345b53"/>
+ <ellipse cx="512" cy="795" rx="271" ry="45" fill="#182b2b" opacity=".35"/>
+ <circle cx="512" cy="491" r="274" fill="#30273f"/>
+ <g clip-path="url(#sphere)">
+  <rect x="250" y="220" width="530" height="275" fill="url(#cap)"/>
+  <rect x="250" y="485" width="530" height="275" fill="url(#mint)"/>
+  <path d="M250 475Q512 531 775 475" fill="none" stroke="#342c45" stroke-width="39"/>
+  <path d="M300 379Q350 275 466 258" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="18" stroke-linecap="round"/>
+ </g>
+ <circle cx="512" cy="500" r="78" fill="#342c45"/>
+ <circle cx="512" cy="500" r="53" fill="#f3e9fa"/>
+ <circle cx="512" cy="500" r="31" fill="#c0e8d2"/>
+ <path d="M277 894Q292 789 242 725Q342 749 357 861Q351 745 390 688Q431 773 406 894Z" fill="url(#grass)"/>
+ <path d="M620 908Q625 786 675 732Q679 817 667 867Q708 772 782 747Q749 834 727 909Z" fill="url(#grass)"/>
+ <path d="M345 938Q400 843 512 840Q615 843 681 938Z" fill="#2b5146"/>
+ <path d="M512 888Q465 817 481 748Q548 784 548 856Q570 794 629 778Q609 851 551 891Z" fill="#c1f4d5"/>
+ <path d="M151 279L160 255L169 279L193 288L169 297L160 321L151 297L127 288Z" fill="#e8d8f5" opacity=".85"/>
+ <circle cx="841" cy="494" r="8" fill="#e8d8f5" opacity=".7"/>
+ <rect x="9" y="9" width="1006" height="1006" rx="203" fill="none" stroke="#e3c7ee" stroke-opacity=".35" stroke-width="18"/>
+</g></svg>
