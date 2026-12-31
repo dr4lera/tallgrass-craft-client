@@ -38,6 +38,6 @@
     });
     status.textContent = `Installers from the latest published ${version} release.`;
   }).catch(() => {
-    status.textContent = 'Showing verified 0.3.1 downloads. All releases has the latest files.';
+    status.textContent = 'Showing verified 0.4.0 downloads. All releases has the latest files.';
   }).finally(() => clearTimeout(timeout));
 })();
