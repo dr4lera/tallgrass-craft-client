@@ -7,3 +7,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 @media(max-width:740px){.downloads .section-head{display:block}.downloads .release-note{display:flex;align-items:center;justify-content:start;gap:16px;margin-top:20px}.version-pill{white-space:nowrap}}
+
+.theme-invite{margin-top:100px;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:44px;border:1px solid var(--line);border-radius:30px;background:#30283f}.theme-invite h2{margin:0 0 18px}.theme-invite p:last-child{max-width:550px;line-height:1.7;color:var(--muted)}.theme-invite>.button{flex-shrink:0}@media(max-width:700px){.theme-invite{margin-top:65px;padding:28px;display:block}.theme-invite>.button{margin-top:14px}}
