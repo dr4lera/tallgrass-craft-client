@@ -1,0 +1,21 @@
+{
+  "enabled": false,
+  "status": "Store setup and delivery testing are underway. Checkout is not open yet.",
+  "currency": "USD",
+  "storeUrl": "https://rockstvr-server-network.tebex.io",
+  "headlessPublicToken": "yp7x-18285c5643fc6e487aa13b8ba480a33479871f48",
+  "packages": {
+    "bars-1000": 7931623,
+    "bars-2500": 7931624,
+    "bars-5000": 7931625,
+    "bars-10000": 7931626,
+    "bars-custom": 7931628
+  },
+  "giftingVerified": false,
+  "customQuantityVerified": false,
+  "deliveryVerified": false,
+  "provider": "tebex",
+  "giftingEnabled": false,
+  "storeApproved": false,
+  "leaderboardVerified": false
+}
